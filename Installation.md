@@ -22,4 +22,4 @@ With HAL being modular, there's only one requirement that's necessary to run her
 
 Hopefully things went smoothly.
 
-If you're on Windows, it's time to install HAL himself. Proceed here.
+If you're on Windows, it's time to install HAL himself. Proceed [here](https://github.com/AnsonRS/HAL-9000/wiki/Downloading-HAL-9000).
